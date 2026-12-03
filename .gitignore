@@ -1,0 +1,5 @@
+.env
+*.local.md
+.sfdx/
+.sf/
+node_modules/

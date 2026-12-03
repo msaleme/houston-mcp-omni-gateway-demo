@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "deepwiki-omni-gateway": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://<your-gateway-host>/deepwiki/"]
+    }
+  }
+}
